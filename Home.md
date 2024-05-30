@@ -4,7 +4,7 @@ I'm going to use this space to provide documentation for the ORC project.  It wi
 
 ORC4 is intended as a tool for controlling small coffee roasters, primarily using electric heat.  These are likely to be homemade units, although conversions of existing equipment is also possible.
 
-![](https://imgur.com/a/WnfPllT)
+https://imgur.com/UGSpClR
 
 Coffee has been important to us for quite some time.
 
